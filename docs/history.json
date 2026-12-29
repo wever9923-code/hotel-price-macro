@@ -21395,5 +21395,125 @@
   "perNight": null,
   "status": "요금 미등록",
   "note": "성인 2인 조식 기준"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "voyage",
+  "site": "monkey",
+  "breakfast": true,
+  "perNight": 326104,
+  "total": 1304416,
+  "room": "보야지 시그니처",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "space",
+  "site": "monkey",
+  "breakfast": true,
+  "perNight": 254182,
+  "total": 1016728,
+  "room": "스페이스 프리미엄",
+  "freeCancel": "03/27 18시까지"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "mirage",
+  "site": "monkey",
+  "breakfast": true,
+  "perNight": 305745,
+  "total": 1222979,
+  "room": "디럭스 익스플로러 - 1 킹베드",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "voyage",
+  "site": "official",
+  "breakfast": true,
+  "perNight": 318176,
+  "total": 1272704,
+  "room": "Voyage Signature",
+  "note": "환불 불가",
+  "promo": "직예약 특전: 토큰 5개/박(기념품·액티비티 교환)"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "space",
+  "site": "official",
+  "breakfast": true,
+  "perNight": 254384,
+  "total": 1017536,
+  "room": "Space Deluxe",
+  "note": "환불 불가 · 무료취소 요금 267,485원(2027.4.19까지)",
+  "promo": "직예약 특전: 토큰 5개/박(기념품·액티비티 교환)"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "mirage",
+  "site": "official",
+  "breakfast": true,
+  "perNight": 279136,
+  "total": 1116544,
+  "room": "Deluxe Explorer King",
+  "note": "Centara The1 회원가(무료 가입) · 비회원 328,396원 · 환불 불가 · 세금 17.7% 포함 환산 · 무료취소 요금 310,151원",
+  "promo": "장기투숙 특가 (회원)"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "voyage",
+  "site": "booking",
+  "breakfast": true,
+  "perNight": 293872,
+  "total": 1175486,
+  "room": "Voyage Signature King",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "space",
+  "site": "booking",
+  "breakfast": true,
+  "perNight": 247172,
+  "total": 988686,
+  "room": "Space Deluxe King Room",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "mirage",
+  "site": "booking",
+  "breakfast": true,
+  "perNight": 326571,
+  "total": 1306285,
+  "room": "디럭스 익스플로러 킹룸",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "voyage",
+  "site": "taecho",
+  "breakfast": true,
+  "perNight": null,
+  "status": "시크릿요금 (문의 필요)",
+  "note": "성인 2인 조식 기준"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "space",
+  "site": "taecho",
+  "breakfast": true,
+  "perNight": 238728,
+  "room": "[27/01/04~27/08/21] EARLY BIRD OFFERS 2027 (EBO) / Space Premium",
+  "note": "성인 2인 조식 기준"
+ },
+ {
+  "ts": "2026-12-29T14:02:11Z",
+  "hotel": "mirage",
+  "site": "taecho",
+  "breakfast": true,
+  "perNight": null,
+  "status": "요금 미등록",
+  "note": "성인 2인 조식 기준"
  }
 ]
