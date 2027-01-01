@@ -21853,5 +21853,103 @@
   "perNight": null,
   "status": "요금 미등록",
   "note": "성인 2인 조식 기준"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "voyage",
+  "site": "monkey",
+  "breakfast": true,
+  "perNight": 323930,
+  "total": 1295719,
+  "room": "보야지 시그니처",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "space",
+  "site": "monkey",
+  "breakfast": true,
+  "perNight": 252646,
+  "total": 1010584,
+  "room": "스페이스 프리미엄",
+  "freeCancel": "03/27 18시까지"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "mirage",
+  "site": "monkey",
+  "breakfast": true,
+  "perNight": 248186,
+  "total": 992744,
+  "room": "디럭스 익스플로러 - 1 킹베드",
+  "freeCancel": "03/27 18시까지"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "mirage",
+  "site": "official",
+  "breakfast": true,
+  "perNight": 278125,
+  "total": 1112500,
+  "room": "Deluxe Explorer King",
+  "note": "Centara The1 회원가(무료 가입) · 비회원 327,206원 · 환불 불가 · 세금 17.7% 포함 환산 · 무료취소 요금 309,028원",
+  "promo": "장기투숙 특가 (회원)"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "voyage",
+  "site": "booking",
+  "breakfast": true,
+  "perNight": 291982,
+  "total": 1167928,
+  "room": "Voyage Signature King",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "space",
+  "site": "booking",
+  "breakfast": true,
+  "perNight": 264712,
+  "total": 1058849,
+  "room": "Space Deluxe King Room",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "mirage",
+  "site": "booking",
+  "breakfast": true,
+  "perNight": 349747,
+  "total": 1398988,
+  "room": "디럭스 익스플로러 킹룸",
+  "note": "환불 불가"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "voyage",
+  "site": "taecho",
+  "breakfast": true,
+  "perNight": null,
+  "status": "시크릿요금 (문의 필요)",
+  "note": "성인 2인 조식 기준"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "space",
+  "site": "taecho",
+  "breakfast": true,
+  "perNight": 237974,
+  "room": "[27/01/04~27/08/21] EARLY BIRD OFFERS 2027 (EBO) / Space Premium",
+  "note": "성인 2인 조식 기준"
+ },
+ {
+  "ts": "2027-01-01T04:07:40Z",
+  "hotel": "mirage",
+  "site": "taecho",
+  "breakfast": true,
+  "perNight": null,
+  "status": "요금 미등록",
+  "note": "성인 2인 조식 기준"
  }
 ]
